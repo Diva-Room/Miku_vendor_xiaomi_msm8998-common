@@ -587,7 +587,6 @@ PRODUCT_PACKAGES += \
     lowi-server \
     mlid \
     mlipayd@1.1 \
-    msm_irqbalance \
     netmgrd \
     pd-mapper \
     pm-proxy \
