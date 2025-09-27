@@ -172,7 +172,7 @@ PRODUCT_PACKAGES += \
     libthermalclient \
     libtime_genoff \
     libtinyxml2_1 \
-    sensors.ssc \
+    sensors.msm8998 \
     vendor.dolby.hardware.dms@1.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
     camera.msm8998 \
