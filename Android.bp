@@ -2268,7 +2268,7 @@ cc_prebuilt_library_shared {
                 "libXMFD_AgeGender",
                 "libjpeg",
                 "libpng",
-                "libdng_sdk",
+                "libdng_sdk_shim",
                 "libpiex",
                 "libnativewindow",
                 "libEGL",
