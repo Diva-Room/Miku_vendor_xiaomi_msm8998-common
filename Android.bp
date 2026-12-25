@@ -776,6 +776,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libgpustats.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -792,6 +793,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgpustats.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -825,7 +827,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libz",
                 "libsync",
-                "libion",
+                "libion_dmaheap",
                 "libc++",
                 "libc",
                 "libm",
@@ -841,7 +843,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libz",
                 "libsync",
-                "libion",
+                "libion_dmaheap",
                 "libc++",
                 "libc",
                 "libm",
@@ -2171,6 +2173,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/camera.msm8998.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "liblog",
                 "libhardware",
                 "libutils",
@@ -2453,7 +2456,7 @@ cc_prebuilt_library_shared {
                 "libacdbrtac",
                 "libadiertac",
                 "libacdb-fts",
-                "libion",
+                "libion_dmaheap",
                 "libc++",
                 "libc",
                 "libm",
@@ -2802,7 +2805,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libion",
+                "libion_dmaheap",
                 "libc++",
                 "libc",
                 "libm",
@@ -2853,6 +2856,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libhal_dbg.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -2905,6 +2909,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libjpegdmahw.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -2931,6 +2936,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libjpegehw.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -2983,6 +2989,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmm-qcamera.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libmmcamera_interface",
@@ -3095,6 +3102,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera2_iface_modules.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "liblog",
                 "libcutils",
                 "libmmcamera2_mct",
@@ -3125,6 +3133,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera2_imglib_modules.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "liblog",
                 "libcutils",
                 "libmmcamera2_mct",
@@ -3273,6 +3282,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera2_pp_buf_mgr.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "libmmcamera2_mct",
                 "libmmcamera_dbg",
@@ -3568,6 +3578,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_dbg.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -3857,6 +3868,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_imglib.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libmmcamera_dbg",
@@ -5610,6 +5622,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmjpeg.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "libfastcvopt",
                 "liblog",
@@ -5638,6 +5651,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmjpeg_interface.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libqomx_core",
@@ -5694,6 +5708,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmqjpeg_codec.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libmmjpeg",
@@ -5724,6 +5739,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmqjpegdma.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -6093,6 +6109,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libvpplibrary.so",
             ],
             shared_libs: [
+                "libion_dmaheap",
                 "libcutils",
                 "libutils",
                 "liblog",
@@ -6888,7 +6905,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "librcc",
-                "libion",
+                "libion_dmaheap",
                 "libhidlbase",
                 "vendor.qti.imsrtpservice@3.0_vendor",
                 "vendor.qti.imsrtpservice@3.0-service-Impl",
